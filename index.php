@@ -20,7 +20,7 @@ $initials = strtoupper(substr(trim($name), 0, 1)) ?: 'N';
 <title><?= e($name) ?> | IT Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="/style.css?v=2">
 </head>
 <body>
 <header class="topbar">
